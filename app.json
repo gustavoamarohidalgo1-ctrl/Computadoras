@@ -38,7 +38,13 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-localization",
+      "expo-sqlite",
+      "expo-video",
+      "expo-font",
+      "expo-speech-recognition",
+      "expo-quick-actions"
     ],
     "experiments": {
       "typedRoutes": true,
